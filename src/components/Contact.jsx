@@ -35,7 +35,7 @@ const Contact = () => {
 
     emailjs
       .send(
-        'service_vrkx9tc',
+        'service_v3eg2gr',
         'template_5svaiig',
         {
           from_name: form.name,
@@ -44,7 +44,7 @@ const Contact = () => {
           to_email: "mohammadkhan6543210@gmail.com",
           message: form.message,
         },
-        'pqz4E41dxu_x2a7j8'
+        'Pzf97dpsYiXJj5Fsj'
       )
       .then(
         () => {
